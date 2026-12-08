@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — صل الكلمة (كلمات متقاطعة)</title>
+  <style>
+    :root {
+      --bg-primary: #101d30;
+      --bg-surface: #182942;
+      --bg-card: #213757;
+      --gold: #d9961e;
+      --gold-light: #ffd685;
+      --teal: #479a9c;
+      --text-main: #f6efe2;
+      --text-muted: #c5d0e0;
+      --border: #3e5577;
+      --ivory: #faf5ea;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(160deg, var(--bg-primary) 0%, #15253d 55%, var(--bg-primary) 100%);
+      color: var(--text-main);
+      line-height: 1.8;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--bg-surface), var(--bg-card));
+      border: 1px solid rgba(217, 150, 30, 0.45);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(217, 150, 30, 0.16);
+      color: var(--gold-light);
+      border: 1px solid rgba(217, 150, 30, 0.45);
+      border-radius: 999px;
+      padding: 4px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--teal);
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 24px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .lang-switch {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active,
+    .lang-btn:hover {
+      background: var(--gold);
+      color: var(--bg-primary);
+      border-color: var(--gold);
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      color: var(--gold-light);
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .card ul {
+      padding-inline-start: 22px;
+      margin-top: 8px;
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    .highlight-box {
+      background: rgba(71, 154, 156, 0.14);
+      border: 1px solid rgba(71, 154, 156, 0.45);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-top: 12px;
+      color: var(--ivory);
+    }
+
+    a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge" id="badge-text">وثيقة رسمية لمتجر Google Play</div>
+      <h1 id="hero-title">سياسة الخصوصية</h1>
+      <div class="subtitle" id="hero-subtitle">تطبيق «صل الكلمة — كلمات متقاطعة»</div>
+      <div class="meta">
+        <span>معرّف الحزمة: <strong>com.waqs.wordconnect.crossword</strong></span>
+        <span id="effective-date">تاريخ السريان: 8 ديسمبر 2026</span>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ARABIC CONTENT -->
+    <main id="content-ar" dir="rtl">
+      <section class="card">
+        <h2>1. نظرة عامة</h2>
+        <p>
+          نحن نحترم خصوصيتك ونلتزم بحمايتها بالكامل. تم تصميم لعبة <strong>«صل الكلمة — كلمات متقاطعة»</strong>
+          لتعمل دون الحاجة إلى إنشاء حساب أو تسجيل دخول أو جمع أي بيانات شخصية من المستخدمين.
+        </p>
+        <div class="highlight-box">
+          <strong>ملخص سريع:</strong> لا يقوم التطبيق بجمع أو تخزين أو مشاركة أو بيع أي بيانات شخصية أو بيانات موقع أو معرّفات جهاز مع أي خوادم أو أطراف خارجية.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. البيانات التي يتم حفظها محلياً</h2>
+        <p>يتم حفظ بيانات اللعب محلياً على جهازك فقط عبر قاعدة بيانات داخلية (Room / SQLite) وإعدادات التطبيق المحلية، وذلك لتحسين تجربتك:</p>
+        <ul>
+          <li>تقدمك في المراحل (المراحل المفتوحة والمكتملة والكلمات المكتشفة).</li>
+          <li>التلميحات المستخدمة، والكلمات الإضافية، ورصيد العملات الافتراضية داخل اللعبة.</li>
+          <li>تفضيل تشغيل الصوت أو كتمه.</li>
+        </ul>
+        <p style="margin-top: 10px;">
+          تبقى هذه البيانات على جهازك حصراً ولا يتم إرسالها إلى أي خادم خارجي.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. الأذونات والإعلانات والجهات الخارجية</h2>
+        <ul>
+          <li><strong>الأذونات:</strong> لا يطلب التطبيق أي أذونات حساسة (لا وصول للكاميرا، ولا للموقع الجغرافي، ولا لجهات الاتصال، ولا للصور أو الملفات).</li>
+          <li><strong>الإعلانات والتحليلات:</strong> لا يحتوي التطبيق على شبكات إعلانية أو أدوات تتبع أو تحليلات خارجية.</li>
+          <li><strong>مشاركة الأسئلة واللعبة:</strong> عند اختيارك الضغط على زر «اسأل صديق» أو «مشاركة اللعبة»، يستخدم التطبيق نافذة المشاركة القياسية في نظام أندرويد لإرسال نص اللغز عبر التطبيق الذي تختاره أنت بمحض إرادتك.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. خصوصية الأطفال</h2>
+        <p>
+          التطبيق مناسب لجميع الفئات العمرية. وبما أن التطبيق لا يجمع أي معلومات شخصية على الإطلاق، فإنه يلتزم بمتطلبات حماية خصوصية الأطفال على الإنترنت ومتطلبات عائلات Google Play.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. حذف البيانات والتحكم بها</h2>
+        <p>
+          يمكنك حذف جميع بيانات تقدمك المحفوظة في أي وقت عبر مسح بيانات التطبيق من إعدادات نظام أندرويد، أو عن طريق إلغاء تثبيت التطبيق من جهازك.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. التحديثات والتواصل معنا</h2>
+        <p>
+          قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة مستقبلاً، وسيتم نشر أي تحديث على هذه الصفحة مع تحديث تاريخ السريان.
+        </p>
+        <p style="margin-top: 8px;">
+          لأي استفسارات أو ملاحظات حول الخصوصية، يمكنك التواصل مع المطوّر عبر البريد الإلكتروني:
+          <br />
+          <a href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="content-en" dir="ltr" class="hidden">
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          We respect your privacy and are committed to protecting it. <strong>Word Connect — Arabic Crossword (صل الكلمة — كلمات متقاطعة)</strong>
+          is designed to work completely offline without requiring account creation, sign-in, or personal data collection.
+        </p>
+        <div class="highlight-box">
+          <strong>Summary:</strong> This app does not collect, transmit, store on external servers, share, or sell any personal data, location data, or device identifiers.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Locally Stored Data</h2>
+        <p>To preserve your gameplay progress, the app stores only non-personal game state locally on your device using Android Room (SQLite) and SharedPreferences:</p>
+        <ul>
+          <li>Unlocked and completed puzzle levels, discovered words, and bonus words.</li>
+          <li>Revealed letter hints and your in-game virtual coin balance.</li>
+          <li>Your sound effects mute/unmute preference.</li>
+        </ul>
+        <p style="margin-top: 10px;">
+          This information never leaves your device.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Permissions, Ads &amp; Third-Party Services</h2>
+        <ul>
+          <li><strong>Permissions:</strong> The app requests no sensitive or runtime permissions (no camera, location, contacts, microphone, or storage access).</li>
+          <li><strong>Ads &amp; Analytics:</strong> The app contains no advertising SDKs, behavioral tracking, or third-party analytics services.</li>
+          <li><strong>User-Initiated Sharing:</strong> When you tap "Ask a Friend" or "Share Game", the app uses the standard Android share sheet so you can share puzzle text with apps of your choice.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Children's Privacy</h2>
+        <p>
+          This word puzzle game is suitable for all ages. Because we do not collect any personal information from any user, the app inherently complies with children's privacy standards.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>
+          You have full control over your local game data. You can erase all saved progress at any time by clearing the app's storage in your Android system settings or by uninstalling the app.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Changes &amp; Contact Us</h2>
+        <p>
+          If we update this Privacy Policy in future versions, the revised policy and effective date will be posted on this page.
+        </p>
+        <p style="margin-top: 8px;">
+          If you have any questions about this Privacy Policy, please contact the developer at:
+          <br />
+          <a href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footer-text">© 2026 صل الكلمة — كلمات متقاطعة | جميع الحقوق محفوظة</span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isAr = lang === "ar";
+      document.documentElement.lang = isAr ? "ar" : "en";
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+
+      document.getElementById("content-ar").classList.toggle("hidden", !isAr);
+      document.getElementById("content-en").classList.toggle("hidden", isAr);
+      document.getElementById("btn-ar").classList.toggle("active", isAr);
+      document.getElementById("btn-en").classList.toggle("active", !isAr);
+
+      document.getElementById("badge-text").textContent = isAr
+        ? "وثيقة رسمية لمتجر Google Play"
+        : "Official Google Play Privacy Policy";
+      document.getElementById("hero-title").textContent = isAr
+        ? "سياسة الخصوصية"
+        : "Privacy Policy";
+      document.getElementById("hero-subtitle").textContent = isAr
+        ? "تطبيق «صل الكلمة — كلمات متقاطعة»"
+        : "Word Connect — Arabic Crossword";
+      document.getElementById("effective-date").textContent = isAr
+        ? "تاريخ السريان: 8 ديسمبر 2026"
+        : "Effective Date: December 8, 2026";
+      document.getElementById("footer-text").textContent = isAr
+        ? "© 2026 صل الكلمة — كلمات متقاطعة | جميع الحقوق محفوظة"
+        : "© 2026 Word Connect — Arabic Crossword | All rights reserved";
+    }
+  </script>
+</body>
+</html>
