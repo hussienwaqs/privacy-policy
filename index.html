@@ -3,19 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية — صل الكلمة (كلمات متقاطعة)</title>
+  <meta name="description" content="سياسة الخصوصية الرسمية للعبة صل الحروف — كلمات متقاطعة (com.waqs.wordconnect.crossword) على متجر Google Play." />
+  <title>سياسة الخصوصية — صل الحروف (كلمات متقاطعة)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-primary: #101d30;
-      --bg-surface: #182942;
-      --bg-card: #213757;
-      --gold: #d9961e;
-      --gold-light: #ffd685;
-      --teal: #479a9c;
+      --bg-deep: #07161d;
+      --bg-surface: #0b262e;
+      --bg-card: #10343f;
+      --gold: #f4b942;
+      --gold-light: #ffe19c;
+      --gold-dark: #b5720c;
+      --teal-light: #3bb9b2;
+      --emerald: #1e8e6e;
+      --emerald-bright: #72f5b4;
       --text-main: #f6efe2;
-      --text-muted: #c5d0e0;
-      --border: #3e5577;
-      --ivory: #faf5ea;
+      --text-muted: #c5dce2;
+      --text-subtle: #9ab4bc;
+      --border: #2b5b66;
     }
 
     * {
@@ -24,105 +31,209 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: "Cairo", "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      background: linear-gradient(160deg, var(--bg-primary) 0%, #15253d 55%, var(--bg-primary) 100%);
+      font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(59, 185, 178, 0.14), transparent 38%),
+        radial-gradient(circle at 86% 14%, rgba(244, 185, 66, 0.13), transparent 36%),
+        linear-gradient(170deg, #061319 0%, #092028 48%, #07161d 100%);
       color: var(--text-main);
-      line-height: 1.8;
+      line-height: 1.85;
       min-height: 100vh;
-      padding: 24px 16px 48px;
+      padding: 28px 16px 56px;
     }
 
     .container {
-      max-width: 860px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
     .hero {
-      background: linear-gradient(135deg, var(--bg-surface), var(--bg-card));
-      border: 1px solid rgba(217, 150, 30, 0.45);
-      border-radius: 24px;
-      padding: 32px 24px;
+      position: relative;
+      background: linear-gradient(145deg, rgba(16, 52, 63, 0.94), rgba(11, 38, 46, 0.96));
+      border: 1.5px solid rgba(244, 185, 66, 0.55);
+      border-radius: 28px;
+      padding: 36px 26px 30px;
       text-align: center;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
       margin-bottom: 24px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(244, 185, 66, 0.14), transparent 55%);
+      pointer-events: none;
     }
 
     .badge {
-      display: inline-block;
-      background: rgba(217, 150, 30, 0.16);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(244, 185, 66, 0.15);
       color: var(--gold-light);
-      border: 1px solid rgba(217, 150, 30, 0.45);
+      border: 1px solid rgba(244, 185, 66, 0.48);
       border-radius: 999px;
-      padding: 4px 16px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      margin-bottom: 12px;
+      padding: 5px 16px;
+      font-family: "Cairo", sans-serif;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 14px;
     }
 
     h1 {
-      font-size: 2rem;
+      font-family: "Cairo", sans-serif;
+      font-size: 2.25rem;
+      font-weight: 800;
       color: var(--gold-light);
+      letter-spacing: -0.01em;
       margin-bottom: 6px;
     }
 
     .subtitle {
-      color: var(--teal);
-      font-size: 1.08rem;
-      font-weight: 600;
-      margin-bottom: 14px;
+      color: var(--teal-light);
+      font-family: "Cairo", sans-serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 16px;
     }
 
     .meta {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 12px 24px;
+      gap: 10px 18px;
       color: var(--text-muted);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .meta-pill {
+      background: rgba(7, 22, 29, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 14px;
+    }
+
+    .meta-pill strong {
+      color: var(--text-main);
     }
 
     .lang-switch {
-      margin-top: 16px;
-      display: flex;
-      justify-content: center;
-      gap: 10px;
+      display: inline-flex;
+      background: rgba(7, 22, 29, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
     }
 
     .lang-btn {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text-main);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 8px 18px;
+      font-family: "Cairo", sans-serif;
+      background: transparent;
+      color: var(--text-muted);
+      border: none;
+      border-radius: 999px;
+      padding: 8px 22px;
       font-size: 0.92rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
     }
 
-    .lang-btn.active,
-    .lang-btn:hover {
-      background: var(--gold);
-      color: var(--bg-primary);
-      border-color: var(--gold);
+    .lang-btn.active {
+      background: linear-gradient(180deg, var(--gold), #d9951b);
+      color: #3e2000;
+      box-shadow: 0 4px 14px rgba(244, 185, 66, 0.35);
+    }
+
+    .lang-btn:not(.active):hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .summary-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .summary-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: rgba(30, 142, 110, 0.2);
+      border: 1px solid rgba(114, 245, 180, 0.35);
+      color: var(--emerald-bright);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .summary-item h3 {
+      font-family: "Cairo", sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .summary-item p {
+      font-size: 0.86rem;
+      color: var(--text-subtle);
+      line-height: 1.5;
     }
 
     .card {
-      background: var(--bg-surface);
+      background: rgba(11, 38, 46, 0.92);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 24px;
+      border-radius: 22px;
+      padding: 26px;
       margin-bottom: 18px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
     }
 
     .card h2 {
+      font-family: "Cairo", sans-serif;
       color: var(--gold-light);
-      font-size: 1.25rem;
-      margin-bottom: 10px;
+      font-size: 1.24rem;
+      font-weight: 800;
+      margin-bottom: 12px;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: rgba(244, 185, 66, 0.16);
+      border: 1px solid rgba(244, 185, 66, 0.45);
+      color: var(--gold);
+      font-size: 0.92rem;
+      font-weight: 800;
+      flex-shrink: 0;
     }
 
     .card p,
@@ -131,31 +242,110 @@
       font-size: 1rem;
     }
 
+    .card p + p {
+      margin-top: 10px;
+    }
+
     .card ul {
       padding-inline-start: 22px;
-      margin-top: 8px;
+      margin-top: 10px;
     }
 
     .card li + li {
-      margin-top: 6px;
+      margin-top: 8px;
+    }
+
+    .card strong {
+      color: var(--text-main);
     }
 
     .highlight-box {
-      background: rgba(71, 154, 156, 0.14);
-      border: 1px solid rgba(71, 154, 156, 0.45);
+      background: rgba(30, 142, 110, 0.14);
+      border: 1px solid rgba(114, 245, 180, 0.35);
       border-radius: 14px;
       padding: 14px 18px;
+      margin-top: 14px;
+      color: var(--text-main);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
       margin-top: 12px;
-      color: var(--ivory);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(43, 91, 102, 0.55);
+      text-align: start;
+      vertical-align: top;
+    }
+
+    th {
+      font-family: "Cairo", sans-serif;
+      background: rgba(16, 52, 63, 0.85);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: rgba(7, 22, 29, 0.72);
+      border: 1px solid rgba(43, 91, 102, 0.7);
+      color: var(--gold-light);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      direction: ltr;
+      display: inline-block;
     }
 
     a {
       color: var(--gold-light);
       text-decoration: none;
+      border-bottom: 1px dashed rgba(255, 225, 156, 0.45);
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--gold);
+      border-bottom-style: solid;
+    }
+
+    .contact-card {
+      background: linear-gradient(145deg, rgba(16, 52, 63, 0.95), rgba(11, 38, 46, 0.96));
+      border: 1.2px solid rgba(244, 185, 66, 0.45);
+      text-align: center;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 14px;
+      font-family: "Cairo", sans-serif;
+      font-weight: 800;
+      font-size: 0.98rem;
+      background: linear-gradient(180deg, var(--gold), #d9951b);
+      color: #3e2000;
+      border-bottom: none;
+      border-radius: 999px;
+      padding: 11px 28px;
+      box-shadow: 0 8px 20px rgba(244, 185, 66, 0.28);
+    }
+
+    .contact-btn:hover {
+      color: #2b1500;
+      filter: brightness(1.06);
     }
 
     .hidden {
@@ -164,163 +354,321 @@
 
     footer {
       text-align: center;
-      color: var(--text-muted);
+      color: var(--text-subtle);
       font-size: 0.88rem;
-      margin-top: 28px;
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(43, 91, 102, 0.45);
     }
 
     @media (max-width: 600px) {
-      h1 {
-        font-size: 1.6rem;
-      }
-      .card {
-        padding: 18px;
-      }
+      h1 { font-size: 1.72rem; }
+      .hero { padding: 26px 18px; }
+      .card { padding: 18px; }
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header class="hero">
-      <div class="badge" id="badge-text">وثيقة رسمية لمتجر Google Play</div>
+      <div class="badge" id="badge-text">وثيقة رسمية متوافقة مع سياسات Google Play</div>
       <h1 id="hero-title">سياسة الخصوصية</h1>
-      <div class="subtitle" id="hero-subtitle">تطبيق «صل الكلمة — كلمات متقاطعة»</div>
+      <div class="subtitle" id="hero-subtitle">لعبة «صل الحروف — كلمات متقاطعة»</div>
       <div class="meta">
-        <span>معرّف الحزمة: <strong>com.waqs.wordconnect.crossword</strong></span>
-        <span id="effective-date">تاريخ السريان: 8 ديسمبر 2026</span>
+        <span class="meta-pill"><span id="pkg-label">الحزمة:</span> <strong>com.waqs.wordconnect.crossword</strong></span>
+        <span class="meta-pill"><span id="ver-label">الإصدار:</span> <strong>1.0.3</strong></span>
+        <span class="meta-pill" id="effective-date">آخر تحديث: 25 ديسمبر 2026</span>
       </div>
-      <div class="lang-switch">
-        <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      <div class="lang-switch" role="tablist" aria-label="Language switcher">
+        <button class="lang-btn active" id="btn-ar" type="button" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">English</button>
       </div>
     </header>
 
     <!-- ARABIC CONTENT -->
     <main id="content-ar" dir="rtl">
-      <section class="card">
-        <h2>1. نظرة عامة</h2>
-        <p>
-          نحن نحترم خصوصيتك ونلتزم بحمايتها بالكامل. تم تصميم لعبة <strong>«صل الكلمة — كلمات متقاطعة»</strong>
-          لتعمل دون الحاجة إلى إنشاء حساب أو تسجيل دخول أو جمع أي بيانات شخصية من المستخدمين.
-        </p>
-        <div class="highlight-box">
-          <strong>ملخص سريع:</strong> لا يقوم التطبيق بجمع أو تخزين أو مشاركة أو بيع أي بيانات شخصية أو بيانات موقع أو معرّفات جهاز مع أي خوادم أو أطراف خارجية.
+      <section class="summary-grid" aria-label="ملخص الخصوصية">
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🔒</div>
+          <h3>بدون حساب أو تسجيل</h3>
+          <p>تعمل اللعبة مباشرةً دون طلب اسم أو بريد إلكتروني أو رقم هاتف.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">💾</div>
+          <h3>حفظ محلي على جهازك</h3>
+          <p>تقدّمك في الـ 500 مرحلة والعملات والنجوم محفوظة على هاتفك فقط.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🛡️</div>
+          <h3>موافقة أوروبا وأمريكا</h3>
+          <p>نستخدم منصة Google UMP للامتثال للوائح GDPR والولايات الأمريكية.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🚫</div>
+          <h3>لا أذونات حساسة</h3>
+          <p>لا وصول للكاميرا أو الميكروفون أو الموقع الدقيق أو الصور أو جهات الاتصال.</p>
         </div>
       </section>
 
       <section class="card">
-        <h2>2. البيانات التي يتم حفظها محلياً</h2>
-        <p>يتم حفظ بيانات اللعب محلياً على جهازك فقط عبر قاعدة بيانات داخلية (Room / SQLite) وإعدادات التطبيق المحلية، وذلك لتحسين تجربتك:</p>
+        <h2><span class="step-num">1</span> نظرة عامة</h2>
+        <p>
+          نحترم خصوصيتك ونلتزم بحمايتها بالكامل. صُمّمت لعبة <strong>«صل الحروف — كلمات متقاطعة»</strong>
+          لتقديم تجربة ألغاز عربية ممتعة تعمل دون الحاجة إلى إنشاء حساب أو تسجيل دخول، وتعمل مراحلها دون اتصال بالإنترنت.
+        </p>
+        <p>
+          لا يجمع المطوّر أي بيانات شخصية تعريفية (مثل الاسم أو البريد الإلكتروني أو الموقع الجغرافي الدقيق).
+          ولتمويل بقاء اللعبة مجانية، نستخدم خدمة الإعلانات الرسمية <strong>Google AdMob</strong> مع الالتزام الكامل
+          بلوائح الخصوصية في أوروبا والمملكة المتحدة والولايات الأمريكية.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">2</span> البيانات المحفوظة محلياً على جهازك</h2>
+        <p>يُحفظ تقدّمك داخل جهازك فقط عبر قاعدة البيانات المحلية (<code>Room / SQLite</code>) وإعدادات التطبيق (<code>SharedPreferences</code>):</p>
         <ul>
-          <li>تقدمك في المراحل (المراحل المفتوحة والمكتملة والكلمات المكتشفة).</li>
-          <li>التلميحات المستخدمة، والكلمات الإضافية، ورصيد العملات الافتراضية داخل اللعبة.</li>
-          <li>تفضيل تشغيل الصوت أو كتمه.</li>
+          <li>تقدّمك في المراحل (المراحل المفتوحة والمكتملة من أصل 500 مرحلة، والكلمات المكتشفة، والنجوم المكتسبة).</li>
+          <li>المربعات المكشوفة بالتلميح، ورصيد العملات الافتراضية داخل اللعبة، وأفضل تتابع حلول متتالية.</li>
+          <li>موعد آخر استلام لمكافأة «هدية اليوم»، وحالة كتم أو تشغيل الصوت، وتجاوز نافذة شرح طريقة اللعب.</li>
         </ul>
-        <p style="margin-top: 10px;">
-          تبقى هذه البيانات على جهازك حصراً ولا يتم إرسالها إلى أي خادم خارجي.
-        </p>
+        <div class="highlight-box">
+          تبقى هذه البيانات محلية على جهازك فقط ولا يتم رفعها أو مشاركتها مع أي خادم خاص بالمطوّر.
+        </div>
       </section>
 
       <section class="card">
-        <h2>3. الأذونات والإعلانات والجهات الخارجية</h2>
+        <h2><span class="step-num">3</span> الإعلانات (Google AdMob) والجهات الخارجية</h2>
+        <p>تدمج اللعبة حزمة <strong>Google Mobile Ads SDK (AdMob)</strong> لعرض نوعين فقط من الإعلانات:</p>
         <ul>
-          <li><strong>الأذونات:</strong> لا يطلب التطبيق أي أذونات حساسة (لا وصول للكاميرا، ولا للموقع الجغرافي، ولا لجهات الاتصال، ولا للصور أو الملفات).</li>
-          <li><strong>الإعلانات والتحليلات:</strong> لا يحتوي التطبيق على شبكات إعلانية أو أدوات تتبع أو تحليلات خارجية.</li>
-          <li><strong>مشاركة الأسئلة واللعبة:</strong> عند اختيارك الضغط على زر «اسأل صديق» أو «مشاركة اللعبة»، يستخدم التطبيق نافذة المشاركة القياسية في نظام أندرويد لإرسال نص اللغز عبر التطبيق الذي تختاره أنت بمحض إرادتك.</li>
+          <li><strong>إعلانات بمكافأة اختيارية (Rewarded Ads):</strong> يشاهدها اللاعب بإرادته الكاملة لفتح «عجلة الحظ»، أو «هدية اليوم»، أو الحصول على عملات مجانية للاستعانة بالتلميحات.</li>
+          <li><strong>إعلانات بينية محدودة التكرار (Interstitial Ads):</strong> تُعرض بعد إنهاء بعض المراحل بفاصل متوازن (لا يقل عن 3 مراحل و90 ثانية بين كل إعلانين).</li>
+        </ul>
+        <p>قد تقوم Google وشركاؤها الإعلانيون بمعالجة البيانات التالية بشكل مشفّر أثناء النقل:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>نوع البيانات</th>
+                <th>الغرض من المعالجة</th>
+                <th>الجهة المعالِجة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>معرّف الإعلانات (Advertising ID)</td>
+                <td>عرض الإعلانات، الحد من تكرارها، قياس الأداء</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td>عنوان IP (لتحديد المنطقة/الدولة التقريبية فقط)</td>
+                <td>تقديم إعلانات ملائمة للمنطقة ومنع الاحتيال</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td>تفاعلات الإعلان ومعلومات الجهاز الأساسية والأعطال</td>
+                <td>تحسين جودة الإعلانات وتشخيص الأخطاء الفنية</td>
+                <td>Google AdMob</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top: 12px;">
+          لمعرفة تفاصيل معالجة البيانات لدى Google يرجى زيارة:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">كيف تستخدم Google المعلومات من التطبيقات والمواقع الشريكة</a>
+          و
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">4</span> الامتثال للوائح الأوروبية (GDPR) والأمريكية (US State Laws)</h2>
+        <p>
+          يدمج التطبيق منصة <strong>Google User Messaging Platform (UMP)</strong> لإدارة الموافقات وفق القوانين الإقليمية:
+        </p>
+        <ul>
+          <li><strong>المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا (GDPR / UK GDPR):</strong> تُعرض نافذة موافقة واضحة عند تشغيل التطبيق قبل طلب أي إعلانات، ولا يتم تحميل الإعلانات إلا وفق خيارك (<code>canRequestAds</code>).</li>
+          <li><strong>الولايات المتحدة الأمريكية (CCPA / CPRA وقوانين الولايات المشمولة):</strong> يتم احترام خيارات المستخدم وإشعارات عدم البيع أو المشاركة (Do Not Sell or Share) عبر نموذج Google UMP المعتمد.</li>
+          <li><strong>تعديل تفضيلاتك في أي وقت:</strong> عندما تتطلب منطقتك ذلك، يظهر داخل اللعبة زر <strong>«إعدادات خصوصية الإعلانات»</strong> لتعديل أو سحب موافقتك فوراً، كما يمكنك إعادة تعيين أو حذف معرّف الإعلانات من إعدادات جهاز أندرويد (الإعدادات ← الخصوصية ← الإعلانات).</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. خصوصية الأطفال</h2>
+        <h2><span class="step-num">5</span> الأذونات المستخدمة ومشاركة المحتوى</h2>
+        <ul>
+          <li><strong>الاتصال بالإنترنت وحالة الشبكة:</strong> <code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code> للتحقق من توفر الشبكة وتحميل الإعلانات ونماذج الخصوصية فقط.</li>
+          <li><strong>معرّف الإعلانات:</strong> <code>AD_ID</code> (يُضاف تلقائياً من حزمة Google AdMob وفق سياسات Google Play).</li>
+          <li><strong>لا توجد أذونات حساسة:</strong> لا تطلب اللعبة الكاميرا، ولا الميكروفون، ولا الموقع الجغرافي الدقيق، ولا جهات الاتصال، ولا إذن قراءة الصور أو الملفات.</li>
+          <li><strong>المشاركة بإرادتك:</strong> عند الضغط على «مشاركة اللعبة» أو «اسأل صديقاً»، تستخدم اللعبة نافذة المشاركة القياسية في أندرويد لإرسال نص اللغز للتطبيق الذي تختاره أنت.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">6</span> خصوصية الأطفال</h2>
         <p>
-          التطبيق مناسب لجميع الفئات العمرية. وبما أن التطبيق لا يجمع أي معلومات شخصية على الإطلاق، فإنه يلتزم بمتطلبات حماية خصوصية الأطفال على الإنترنت ومتطلبات عائلات Google Play.
+          لعبة «صل الحروف» موجهة للجمهور العام ومحبي الألغاز اللغوية العربية، ولا نقوم عن علم بجمع أي معلومات شخصية من الأطفال دون السن القانوني.
+          ونلتزم التزاماً كاملاً بسياسات Google Play ومتطلبات Google AdMob الخاصة بحماية المستخدمين والفئات العمرية.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. حذف البيانات والتحكم بها</h2>
+        <h2><span class="step-num">7</span> حذف البيانات والاحتفاظ بها</h2>
         <p>
-          يمكنك حذف جميع بيانات تقدمك المحفوظة في أي وقت عبر مسح بيانات التطبيق من إعدادات نظام أندرويد، أو عن طريق إلغاء تثبيت التطبيق من جهازك.
+          بما أن جميع بيانات اللعب محفوظة محلياً على جهازك ولا نملك خوادم لتخزين حسابات، يمكنك حذف بياناتك بالكامل وبشكل فوري عبر:
         </p>
+        <ul>
+          <li>مسح بيانات التطبيق من إعدادات أندرويد (التطبيقات ← صل الحروف ← مساحة التخزين ← مسح البيانات).</li>
+          <li>أو إلغاء تثبيت اللعبة من جهازك.</li>
+          <li>وإعادة ضبط أو حذف معرّف الإعلانات من إعدادات Google على جهازك.</li>
+        </ul>
       </section>
 
-      <section class="card">
-        <h2>6. التحديثات والتواصل معنا</h2>
+      <section class="card contact-card">
+        <h2 style="justify-content: center;"><span class="step-num">8</span> التحديثات والتواصل معنا</h2>
         <p>
-          قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة مستقبلاً، وسيتم نشر أي تحديث على هذه الصفحة مع تحديث تاريخ السريان.
+          قد يتم تحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة أو تغييرات تنظيمية، وسيظهر أحدث تاريخ سريان أعلى هذه الصفحة.
+          لأي استفسار حول الخصوصية أو حقوقك، يمكنك التواصل مع المطوّر مباشرةً عبر البريد الإلكتروني:
         </p>
-        <p style="margin-top: 8px;">
-          لأي استفسارات أو ملاحظات حول الخصوصية، يمكنك التواصل مع المطوّر عبر البريد الإلكتروني:
-          <br />
-          <a href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
-        </p>
+        <a class="contact-btn" href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
       </section>
     </main>
 
     <!-- ENGLISH CONTENT -->
     <main id="content-en" dir="ltr" class="hidden">
-      <section class="card">
-        <h2>1. Overview</h2>
-        <p>
-          We respect your privacy and are committed to protecting it. <strong>Word Connect — Arabic Crossword (صل الكلمة — كلمات متقاطعة)</strong>
-          is designed to work completely offline without requiring account creation, sign-in, or personal data collection.
-        </p>
-        <div class="highlight-box">
-          <strong>Summary:</strong> This app does not collect, transmit, store on external servers, share, or sell any personal data, location data, or device identifiers.
+      <section class="summary-grid" aria-label="Privacy summary">
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🔒</div>
+          <h3>No Account Required</h3>
+          <p>Play instantly with no name, email, or phone sign-up needed.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">💾</div>
+          <h3>Local Device Storage</h3>
+          <p>Your 500-level progress, coins, and stars stay strictly on your phone.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🛡️</div>
+          <h3>EU &amp; US Compliance</h3>
+          <p>Powered by Google UMP for GDPR and US State privacy regulations.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon" aria-hidden="true">🚫</div>
+          <h3>No Sensitive Permissions</h3>
+          <p>No camera, microphone, precise location, contacts, or media access.</p>
         </div>
       </section>
 
       <section class="card">
-        <h2>2. Locally Stored Data</h2>
-        <p>To preserve your gameplay progress, the app stores only non-personal game state locally on your device using Android Room (SQLite) and SharedPreferences:</p>
+        <h2><span class="step-num">1</span> Overview</h2>
+        <p>
+          We respect your privacy and are committed to protecting it. <strong>Word Connect — Arabic Crossword (صل الحروف — كلمات متقاطعة)</strong>
+          requires no account creation or sign-in, and all 500 puzzle levels work offline.
+        </p>
+        <p>
+          The developer does not collect personally identifiable information (such as your name, email address, or precise location).
+          To keep the game free, the app integrates <strong>Google AdMob</strong> with full support for European and US privacy regulations.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">2</span> Locally Stored Game Data</h2>
+        <p>Gameplay progress is saved strictly on your device using Android <code>Room / SQLite</code> and <code>SharedPreferences</code>:</p>
         <ul>
-          <li>Unlocked and completed puzzle levels, discovered words, and bonus words.</li>
-          <li>Revealed letter hints and your in-game virtual coin balance.</li>
-          <li>Your sound effects mute/unmute preference.</li>
+          <li>Unlocked and completed levels (out of 500), discovered words, and earned stars.</li>
+          <li>Revealed hint cells, virtual coin balance, and best winning combo streak.</li>
+          <li>Daily Gift claim timestamp, sound mute/unmute setting, and tutorial completion flag.</li>
         </ul>
-        <p style="margin-top: 10px;">
-          This information never leaves your device.
-        </p>
+        <div class="highlight-box">
+          This data remains solely on your device and is never transmitted to any developer-owned server.
+        </div>
       </section>
 
       <section class="card">
-        <h2>3. Permissions, Ads &amp; Third-Party Services</h2>
+        <h2><span class="step-num">3</span> Advertising (Google AdMob) &amp; Third Parties</h2>
+        <p>The app integrates <strong>Google Mobile Ads SDK (AdMob)</strong> for two ad formats:</p>
         <ul>
-          <li><strong>Permissions:</strong> The app requests no sensitive or runtime permissions (no camera, location, contacts, microphone, or storage access).</li>
-          <li><strong>Ads &amp; Analytics:</strong> The app contains no advertising SDKs, behavioral tracking, or third-party analytics services.</li>
-          <li><strong>User-Initiated Sharing:</strong> When you tap "Ask a Friend" or "Share Game", the app uses the standard Android share sheet so you can share puzzle text with apps of your choice.</li>
+          <li><strong>Optional Rewarded Ads:</strong> User-initiated video ads used to spin the Lucky Wheel, open the Daily Gift chest, or earn bonus coins for hints.</li>
+          <li><strong>Frequency-Capped Interstitial Ads:</strong> Shown after selected completed levels with a strict minimum cap of 3 levels and 90 seconds between ads.</li>
+        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Purpose</th>
+                <th>Processor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Advertising ID</td>
+                <td>Ad delivery, frequency capping, performance measurement</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td>IP address (approximate region only)</td>
+                <td>Regional ad compliance and fraud prevention</td>
+                <td>Google AdMob</td>
+              </tr>
+              <tr>
+                <td>Ad interactions &amp; basic device/crash diagnostics</td>
+                <td>Ad quality and technical stability</td>
+                <td>Google AdMob</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top: 12px;">
+          Learn more at:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Partner Sites Policy</a>
+          and
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">4</span> European (GDPR) &amp; US State Privacy Compliance</h2>
+        <p>The app uses <strong>Google User Messaging Platform (UMP)</strong> to manage regional privacy consent:</p>
+        <ul>
+          <li><strong>EEA, UK &amp; Switzerland (GDPR):</strong> Displays a certified consent dialog prior to requesting ads, respecting your choices via <code>canRequestAds()</code>.</li>
+          <li><strong>United States (CCPA / CPRA &amp; applicable state laws):</strong> Honors state privacy notices and opt-out choices ("Do Not Sell or Share") through Google UMP.</li>
+          <li><strong>Updating Your Choices:</strong> Whenever required by your region, an in-app "Ad Privacy Settings" option lets you review or change your consent at any time. You can also reset or delete your Advertising ID in Android Settings (Privacy &rarr; Ads).</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Children's Privacy</h2>
+        <h2><span class="step-num">5</span> Permissions &amp; User-Initiated Sharing</h2>
+        <ul>
+          <li><strong>Network Access:</strong> <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely to fetch ads and consent forms.</li>
+          <li><strong>Advertising ID:</strong> <code>AD_ID</code> (declared via Google Mobile Ads SDK).</li>
+          <li><strong>No Sensitive Permissions:</strong> No camera, microphone, precise location, contacts, or photo/storage permissions are requested.</li>
+          <li><strong>Sharing:</strong> "Share Game" and "Ask a Friend" use the standard Android share sheet only when you tap them.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="step-num">6</span> Children's Privacy</h2>
         <p>
-          This word puzzle game is suitable for all ages. Because we do not collect any personal information from any user, the app inherently complies with children's privacy standards.
+          This Arabic word puzzle game is designed for a general audience and does not knowingly collect personal information from children. We adhere to Google Play and Google AdMob policies for safe, appropriate experiences.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Data Retention &amp; Deletion</h2>
-        <p>
-          You have full control over your local game data. You can erase all saved progress at any time by clearing the app's storage in your Android system settings or by uninstalling the app.
-        </p>
+        <h2><span class="step-num">7</span> Data Retention &amp; Deletion</h2>
+        <p>All game progress is stored locally on your device. You may delete it immediately by clearing the app's storage in Android Settings or uninstalling the app, and you may reset your Advertising ID in Android Privacy settings.</p>
       </section>
 
-      <section class="card">
-        <h2>6. Changes &amp; Contact Us</h2>
+      <section class="card contact-card">
+        <h2 style="justify-content: center;"><span class="step-num">8</span> Updates &amp; Contact Us</h2>
         <p>
-          If we update this Privacy Policy in future versions, the revised policy and effective date will be posted on this page.
+          We may update this Privacy Policy as features evolve or regulations change, updating the effective date at the top of this page.
+          For any privacy inquiries, contact the developer at:
         </p>
-        <p style="margin-top: 8px;">
-          If you have any questions about this Privacy Policy, please contact the developer at:
-          <br />
-          <a href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
-        </p>
+        <a class="contact-btn" href="mailto:hussien.waqs@gmail.com">hussien.waqs@gmail.com</a>
       </section>
     </main>
 
     <footer>
-      <span id="footer-text">© 2026 صل الكلمة — كلمات متقاطعة | جميع الحقوق محفوظة</span>
+      <span id="footer-text">© 2026 صل الحروف — كلمات متقاطعة | معرّف الحزمة: com.waqs.wordconnect.crossword | جميع الحقوق محفوظة</span>
     </footer>
   </div>
 
@@ -336,20 +684,22 @@
       document.getElementById("btn-en").classList.toggle("active", !isAr);
 
       document.getElementById("badge-text").textContent = isAr
-        ? "وثيقة رسمية لمتجر Google Play"
+        ? "وثيقة رسمية متوافقة مع سياسات Google Play"
         : "Official Google Play Privacy Policy";
       document.getElementById("hero-title").textContent = isAr
         ? "سياسة الخصوصية"
         : "Privacy Policy";
       document.getElementById("hero-subtitle").textContent = isAr
-        ? "تطبيق «صل الكلمة — كلمات متقاطعة»"
+        ? "لعبة «صل الحروف — كلمات متقاطعة»"
         : "Word Connect — Arabic Crossword";
+      document.getElementById("pkg-label").textContent = isAr ? "الحزمة:" : "Package:";
+      document.getElementById("ver-label").textContent = isAr ? "الإصدار:" : "Version:";
       document.getElementById("effective-date").textContent = isAr
-        ? "تاريخ السريان: 8 ديسمبر 2026"
-        : "Effective Date: December 8, 2026";
+        ? "آخر تحديث: 25 ديسمبر 2026"
+        : "Last Updated: December 25, 2026";
       document.getElementById("footer-text").textContent = isAr
-        ? "© 2026 صل الكلمة — كلمات متقاطعة | جميع الحقوق محفوظة"
-        : "© 2026 Word Connect — Arabic Crossword | All rights reserved";
+        ? "© 2026 صل الحروف — كلمات متقاطعة | معرّف الحزمة: com.waqs.wordconnect.crossword | جميع الحقوق محفوظة"
+        : "© 2026 Word Connect — Arabic Crossword | Package: com.waqs.wordconnect.crossword | All rights reserved";
     }
   </script>
 </body>
